@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealSieve — real Black Friday deals, checked</title>
+<meta name="description" content="A Black Friday and Cyber Monday deal finder: 42 real deals, each price checked at its store, with an honest verdict on whether it is really a deal.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="site-head">
+  <div class="brand">
+    <h1><a href="#/">DealSieve</a></h1>
+    <p class="tagline">Sift the real deals from the noise.</p>
+  </div>
+  <p class="checked-line" id="checked-line"></p>
+</header>
+
+<section class="controls" aria-label="Search and filter deals">
+  <label class="search-label">Search <input id="q" type="search" placeholder="Try “AirPods”, “TV” or “Dyson”…" autocomplete="off"></label>
+  <label>Category <select id="cat"></select></label>
+  <label>Store <select id="store"></select></label>
+  <label>Discount <select id="min">
+    <option value="0">Any discount</option>
+    <option value="20">20% off or more</option>
+    <option value="30">30% off or more</option>
+    <option value="40">40% off or more</option>
+    <option value="50">50% off or more</option>
+  </select></label>
+  <label>Sort <select id="sort">
+    <option value="best">Best first</option>
+    <option value="discount">Biggest discount</option>
+    <option value="saved">Most dollars saved</option>
+    <option value="price-asc">Price: low to high</option>
+    <option value="price-desc">Price: high to low</option>
+    <option value="name">Name A–Z</option>
+  </select></label>
+  <button id="clear" type="button">Clear filters</button>
+</section>
+
+<main id="app" aria-live="polite"></main>
+
+<footer class="site-foot">
+  <h2>How these deals were checked</h2>
+  <p>Every deal on this board was found and checked by the agent that built this site on 28 Nov 2026 (03:35 WITA). Each price was read from the deals source named on the deal — 9to5Mac's Amazon Black Friday Day 7 coverage, PC Guide's live Black Friday blog, or a roundup whose prices were checked live on each store's own product page on 27 Nov 2026. The discount on every card is computed from the sale price and the usual price shown — it is never typed in. Nothing here is copied from another deal site's brand, text or images: the design, the words and the verdicts are this site's own.</p>
+  <p>Prices move fast in a sale and stock runs out. Confirm the price at the store before you buy — the store link on each deal takes you straight there.</p>
+  <p class="fine">DealSieve is an independent deal finder. Store names are used only to say where a deal lives. Black Friday runs 27 Nov – Cyber Monday 30 Nov 2026.</p>
+</footer>
+</body>
+</html>
